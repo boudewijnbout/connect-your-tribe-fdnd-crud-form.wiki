@@ -1,0 +1,1 @@
+Het testen door de door mij geschreven code van de website ging eigenlijk al automatisch tijdens het bouwen van de website. Tijdens het testen kwam ik er nog wel achter dat de "Student toevoegen" knop op de overzichtspagina op safari op een andere plek wordt gepositioneerd. Dit heb ik nog niet kunnen oplossen, maar heb ik wel als issue ingeschoten.
