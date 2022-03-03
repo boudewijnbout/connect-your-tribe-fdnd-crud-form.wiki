@@ -10,6 +10,6 @@
 
 🗺 Vind je weg door onze applicatie
 
-* [🖥 Code](https://github.com/boudewijnbout/connect-your-tribe-fdnd-visitekaartje)
-* [⚠️ Issues](https://github.com/boudewijnbout/connect-your-tribe-fdnd-visitekaartje/issues)
-* [🌐 Live site](https://boudewijnbout.github.io/connect-your-tribe-fdnd-visitekaartje/)
+* [🖥 Code](https://github.com/boudewijnbout/connect-your-tribe-fdnd-crud-form)
+* [⚠️ Issues](https://github.com/boudewijnbout/connect-your-tribe-fdnd-crud-form/issues)
+* [🌐 Live site](https://boudewijnbout.github.io/connect-your-tribe-fdnd-crud-form/)
